@@ -10,12 +10,12 @@
 </p>
 
 ## 🚀 About Me 
-I am a Computer Science student and  Data Engineer focused on building high-signal, deep tech infrastructure. I specialize in turning messy data into structured, high-performance environments.
+I am a Data Engineer focused on building high-signal, deep tech infrastructure. I specialize in turning messy data into structured, high-performance environments.
 
 I advocate for **Sanity over Vanity**—designing data systems and business metrics that drive real value rather than just inflating numbers. Whether I'm architecting a SQL Server data warehouse or automating ETL pipelines, I aim for a minimalist, "hardcore" technical aesthetic that prioritizes clarity and efficiency.
 
 When I'm not in the terminal, I'm documenting my journey toward graduation and exploring the intersection of data engineering and the Web3 ecosystem.
-## `contact: okunolaolamide7@gmail.com`
+
       
 ## 🔭 What I'm Currently Working On 
 
