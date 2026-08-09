@@ -48,12 +48,12 @@ My toolkit for coding, data analysis, technical writing, and building projects:
 ### GitHub Stats & Grind
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=midexol&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mide_xol's GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=midexol&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mide_xol's GitHub Stats" width="49%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=midexol&theme=tokyonight&hide_border=true" alt="Mide_xol's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=midexol&theme=tokyonight&layout=compact&hide_border=true" alt="Most Used Languages" width="60%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=midexol&theme=tokyonight&layout=compact&hide_border=true" alt="Most Used Languages" width="60%" />
 </p>
 
 ---
