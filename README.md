@@ -8,9 +8,6 @@
   <b>A Python-slinging, data-analyzing, tech-writing developer on a quest to conquer code, insights, and storytelling.</b>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/skills/python-colored.svg" width="100" height="100" alt="Python Logo" />
-</p>
 
 ---
 
@@ -52,9 +49,6 @@ My toolkit for coding, data analysis, technical writing, and building projects:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=midexol&theme=tokyonight&hide_border=true" alt="Mide_xol's GitHub Streak" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=midexol&theme=tokyonight&layout=compact&hide_border=true" alt="Most Used Languages" width="60%" />
-</p>
 
 ---
 
